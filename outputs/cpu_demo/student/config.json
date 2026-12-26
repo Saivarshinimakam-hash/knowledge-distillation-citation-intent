@@ -1,0 +1,21 @@
+{
+  "format_version": 1,
+  "mode": "cpu_demo",
+  "role": "student",
+  "feature_count": 4096,
+  "embedding_dim": 24,
+  "use_bigrams": false,
+  "class_names": [
+    "Method",
+    "Background",
+    "Result comparison"
+  ],
+  "seed": 43,
+  "device": "cpu",
+  "training_method": "soft_kd",
+  "temperature": 3.0,
+  "alpha": 0.7,
+  "best_epoch": 3,
+  "training_seconds": 1.354988700011745,
+  "parameter_count": 98403
+}

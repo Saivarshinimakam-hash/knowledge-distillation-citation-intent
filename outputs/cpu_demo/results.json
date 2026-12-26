@@ -1,0 +1,258 @@
+{
+  "status": "completed",
+  "mode": "cpu_demo",
+  "title": "Lightweight CPU knowledge-distillation demonstration",
+  "is_scibert_research": false,
+  "seed": 42,
+  "device": "cpu",
+  "training_config": {
+    "epochs": 3,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "temperature": 3.0,
+    "alpha": 0.7,
+    "student_objective": "(1-alpha)*CE + alpha*T^2*KL"
+  },
+  "training_duration_seconds": {
+    "teacher": 2.162391599966213,
+    "student": 1.354988700011745
+  },
+  "split_sizes": {
+    "train": 8194,
+    "validation": 916,
+    "test": 1859
+  },
+  "teacher": {
+    "architecture": "hashed unigram+bigram EmbeddingBag, 64 dimensions",
+    "best_epoch": 2,
+    "parameter_count": 1048835,
+    "checkpoint_size_bytes": 4202340,
+    "validation_metrics": {
+      "accuracy": 0.7805676855895196,
+      "macro_precision": 0.787830354420104,
+      "macro_recall": 0.698522196680528,
+      "macro_f1": 0.7308437258888182,
+      "per_class": {
+        "Method": {
+          "precision": 0.7565217391304347,
+          "recall": 0.6823529411764706,
+          "f1": 0.7175257731958763,
+          "support": 255
+        },
+        "Background": {
+          "precision": 0.7841845140032949,
+          "recall": 0.8847583643122676,
+          "f1": 0.8314410480349346,
+          "support": 538
+        },
+        "Result comparison": {
+          "precision": 0.8227848101265823,
+          "recall": 0.5284552845528455,
+          "f1": 0.6435643564356436,
+          "support": 123
+        }
+      },
+      "confusion_matrix": [
+        [
+          174,
+          78,
+          3
+        ],
+        [
+          51,
+          476,
+          11
+        ],
+        [
+          5,
+          53,
+          65
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Method",
+        "Background",
+        "Result comparison"
+      ]
+    },
+    "test_metrics": {
+      "accuracy": 0.7907477138246369,
+      "macro_precision": 0.7811707407287755,
+      "macro_recall": 0.7421993581731873,
+      "macro_f1": 0.7585152549109678,
+      "per_class": {
+        "Method": {
+          "precision": 0.815442561205273,
+          "recall": 0.7168874172185431,
+          "f1": 0.7629955947136564,
+          "support": 604
+        },
+        "Background": {
+          "precision": 0.7893309222423146,
+          "recall": 0.8765060240963856,
+          "f1": 0.8306374881065652,
+          "support": 996
+        },
+        "Result comparison": {
+          "precision": 0.7387387387387387,
+          "recall": 0.6332046332046332,
+          "f1": 0.6819126819126818,
+          "support": 259
+        }
+      },
+      "confusion_matrix": [
+        [
+          433,
+          151,
+          20
+        ],
+        [
+          85,
+          873,
+          38
+        ],
+        [
+          13,
+          82,
+          164
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Method",
+        "Background",
+        "Result comparison"
+      ]
+    },
+    "cpu_inference": {
+      "batch_size": 1,
+      "warmup_runs": 5,
+      "measured_runs": 50,
+      "median_latency_ms": 0.17824990209192038,
+      "p95_latency_ms": 0.1970999874174595,
+      "throughput_examples_per_second": 5610.101258200509
+    },
+    "checkpoint": "teacher/model.pt"
+  },
+  "student": {
+    "architecture": "hashed unigram EmbeddingBag, 24 dimensions",
+    "training_method": "soft_kd",
+    "best_epoch": 3,
+    "parameter_count": 98403,
+    "checkpoint_size_bytes": 400709,
+    "validation_metrics": {
+      "accuracy": 0.7718340611353712,
+      "macro_precision": 0.7678835129249909,
+      "macro_recall": 0.6824809459553157,
+      "macro_f1": 0.7133881036058902,
+      "per_class": {
+        "Method": {
+          "precision": 0.7488789237668162,
+          "recall": 0.6549019607843137,
+          "f1": 0.698744769874477,
+          "support": 255
+        },
+        "Background": {
+          "precision": 0.7797716150081566,
+          "recall": 0.8884758364312267,
+          "f1": 0.8305821025195482,
+          "support": 538
+        },
+        "Result comparison": {
+          "precision": 0.775,
+          "recall": 0.5040650406504065,
+          "f1": 0.6108374384236452,
+          "support": 123
+        }
+      },
+      "confusion_matrix": [
+        [
+          167,
+          82,
+          6
+        ],
+        [
+          48,
+          478,
+          12
+        ],
+        [
+          8,
+          53,
+          62
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Method",
+        "Background",
+        "Result comparison"
+      ]
+    },
+    "test_metrics": {
+      "accuracy": 0.7832167832167832,
+      "macro_precision": 0.7626373374577534,
+      "macro_recall": 0.7305469288234788,
+      "macro_f1": 0.7440341398644704,
+      "per_class": {
+        "Method": {
+          "precision": 0.8241965973534972,
+          "recall": 0.7218543046357616,
+          "f1": 0.7696381288614298,
+          "support": 604
+        },
+        "Background": {
+          "precision": 0.7854545454545454,
+          "recall": 0.8674698795180723,
+          "f1": 0.8244274809160307,
+          "support": 996
+        },
+        "Result comparison": {
+          "precision": 0.6782608695652174,
+          "recall": 0.6023166023166023,
+          "f1": 0.6380368098159509,
+          "support": 259
+        }
+      },
+      "confusion_matrix": [
+        [
+          436,
+          152,
+          16
+        ],
+        [
+          74,
+          864,
+          58
+        ],
+        [
+          19,
+          84,
+          156
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "Method",
+        "Background",
+        "Result comparison"
+      ]
+    },
+    "cpu_inference": {
+      "batch_size": 1,
+      "warmup_runs": 5,
+      "measured_runs": 50,
+      "median_latency_ms": 0.17030001617968082,
+      "p95_latency_ms": 0.19359984435141087,
+      "throughput_examples_per_second": 5871.990046935262
+    },
+    "checkpoint": "student/model.pt"
+  },
+  "teacher_targets": {
+    "source_split": "train",
+    "example_count": 8194,
+    "path": "teacher_train_logits.pt"
+  },
+  "limitations": [
+    "This lightweight demonstration is not the SciBERT teacher or S2/S4/S6 research experiment.",
+    "Teacher targets are generated only for training rows; validation selects checkpoints and test is used only for final evaluation.",
+    "Hash-based features are used to keep the CPU workflow small and fast."
+  ]
+}

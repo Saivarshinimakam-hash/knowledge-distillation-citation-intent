@@ -1,0 +1,165 @@
+{
+  "status": "in_progress",
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 1.097265856496468,
+      "validation_metrics": {
+        "accuracy": 0.6746724890829694,
+        "macro_precision": 0.7918618136402159,
+        "macro_recall": 0.47105189704860084,
+        "macro_f1": 0.46640417275212526,
+        "per_class": {
+          "Method": {
+            "precision": 0.710691823899371,
+            "recall": 0.44313725490196076,
+            "f1": 0.5458937198067633,
+            "support": 255
+          },
+          "Background": {
+            "precision": 0.6648936170212766,
+            "recall": 0.929368029739777,
+            "f1": 0.7751937984496124,
+            "support": 538
+          },
+          "Result comparison": {
+            "precision": 1.0,
+            "recall": 0.04065040650406504,
+            "f1": 0.078125,
+            "support": 123
+          }
+        },
+        "confusion_matrix": [
+          [
+            113,
+            142,
+            0
+          ],
+          [
+            38,
+            500,
+            0
+          ],
+          [
+            8,
+            110,
+            5
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Method",
+          "Background",
+          "Result comparison"
+        ]
+      },
+      "selected_as_best": true
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.5387785067231241,
+      "validation_metrics": {
+        "accuracy": 0.7510917030567685,
+        "macro_precision": 0.7480876604660366,
+        "macro_recall": 0.6387474613867067,
+        "macro_f1": 0.6727209142824361,
+        "per_class": {
+          "Method": {
+            "precision": 0.7440758293838863,
+            "recall": 0.615686274509804,
+            "f1": 0.6738197424892705,
+            "support": 255
+          },
+          "Background": {
+            "precision": 0.7539184952978056,
+            "recall": 0.8940520446096655,
+            "f1": 0.8180272108843537,
+            "support": 538
+          },
+          "Result comparison": {
+            "precision": 0.746268656716418,
+            "recall": 0.4065040650406504,
+            "f1": 0.5263157894736842,
+            "support": 123
+          }
+        },
+        "confusion_matrix": [
+          [
+            157,
+            92,
+            6
+          ],
+          [
+            46,
+            481,
+            11
+          ],
+          [
+            8,
+            65,
+            50
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Method",
+          "Background",
+          "Result comparison"
+        ]
+      },
+      "selected_as_best": true
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.34129260023403435,
+      "validation_metrics": {
+        "accuracy": 0.7718340611353712,
+        "macro_precision": 0.7678835129249909,
+        "macro_recall": 0.6824809459553157,
+        "macro_f1": 0.7133881036058902,
+        "per_class": {
+          "Method": {
+            "precision": 0.7488789237668162,
+            "recall": 0.6549019607843137,
+            "f1": 0.698744769874477,
+            "support": 255
+          },
+          "Background": {
+            "precision": 0.7797716150081566,
+            "recall": 0.8884758364312267,
+            "f1": 0.8305821025195482,
+            "support": 538
+          },
+          "Result comparison": {
+            "precision": 0.775,
+            "recall": 0.5040650406504065,
+            "f1": 0.6108374384236452,
+            "support": 123
+          }
+        },
+        "confusion_matrix": [
+          [
+            167,
+            82,
+            6
+          ],
+          [
+            48,
+            478,
+            12
+          ],
+          [
+            8,
+            53,
+            62
+          ]
+        ],
+        "confusion_matrix_labels": [
+          "Method",
+          "Background",
+          "Result comparison"
+        ]
+      },
+      "selected_as_best": true
+    }
+  ]
+}

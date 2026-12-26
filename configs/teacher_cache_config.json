@@ -1,0 +1,28 @@
+{
+  "teacher_config_path": "configs/teacher_config.json",
+  "data_config_path": "configs/data_config.json",
+  "processed_dataset_dir": null,
+  "teacher_checkpoint": null,
+  "output_dir": "data/caches/teacher_train",
+  "id_column": "id",
+  "batch_size": 8,
+  "shard_size": 64,
+  "expected_train_examples": 8194,
+  "selected_teacher_layers": [
+    0,
+    2,
+    4,
+    7,
+    9,
+    11
+  ],
+  "max_sequence_length": 128,
+  "logits_precision": "float32",
+  "hidden_states_precision": "float16",
+  "seed": 42,
+  "label_to_id": {
+    "Method": 0,
+    "Background": 1,
+    "Result comparison": 2
+  }
+}

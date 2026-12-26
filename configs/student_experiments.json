@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "data_config_path": "configs/data_config.json",
+  "teacher_config_path": "configs/teacher_config.json",
+  "teacher_cache_config_path": "configs/teacher_cache_config.json",
+  "processed_dataset_dir": "data/processed/scicite_tokenized",
+  "teacher_cache_dir": "data/caches/teacher_train",
+  "teacher_checkpoint": null,
+  "output_dir": "outputs/students",
+  "device": "auto",
+  "training": {
+    "epochs": 5,
+    "batch_size": 8,
+    "evaluation_batch_size": 16,
+    "learning_rate": 0.00002,
+    "weight_decay": 0.01,
+    "gradient_accumulation_steps": 2,
+    "warmup_ratio": 0.1,
+    "max_gradient_norm": 1.0,
+    "temperature": 3.0,
+    "kd_alpha": 0.7,
+    "feature_beta": 0.5,
+    "augmentation_probability": 0.5,
+    "mixed_precision": true
+  },
+  "experiments": [
+    {"student": "S2", "method": "CE"},
+    {"student": "S2", "method": "Soft KD"},
+    {"student": "S2", "method": "Feature KD"},
+    {"student": "S2", "method": "Augmentation KD"},
+    {"student": "S4", "method": "CE"},
+    {"student": "S4", "method": "Soft KD"},
+    {"student": "S4", "method": "Feature KD"},
+    {"student": "S4", "method": "Augmentation KD"},
+    {"student": "S6", "method": "CE"},
+    {"student": "S6", "method": "Soft KD"},
+    {"student": "S6", "method": "Feature KD"},
+    {"student": "S6", "method": "Augmentation KD"}
+  ]
+}

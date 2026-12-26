@@ -1,0 +1,89 @@
+{
+  "splits": {
+    "train": {
+      "num_examples": 8194,
+      "class_distribution": {
+        "method": {
+          "count": 2266,
+          "percentage": 27.65
+        },
+        "background": {
+          "count": 4840,
+          "percentage": 59.07
+        },
+        "result": {
+          "count": 1088,
+          "percentage": 13.28
+        }
+      },
+      "sample_records": [
+        {
+          "text": "However, how frataxin interacts with the Fe-S cluster biosynthesis components remains unclear as direct one-to-one interactions with each component were reported (IscS [12,22], IscU/Isu1 [6,11,16] or ISD11/Isd11 [14,15]).",
+          "label": "background"
+        },
+        {
+          "text": "In the study by Hickey et al. (2012), spikes were sampled from the field at the point of physiological\nrobinson et al.: genomic regions influencing root traits in barley 11 of 13\nmaturity, dried, grain threshed by hand, and stored at −20C to preserve grain dormancy before germination testing.",
+          "label": "background"
+        }
+      ]
+    },
+    "validation": {
+      "num_examples": 916,
+      "class_distribution": {
+        "method": {
+          "count": 255,
+          "percentage": 27.84
+        },
+        "background": {
+          "count": 538,
+          "percentage": 58.73
+        },
+        "result": {
+          "count": 123,
+          "percentage": 13.43
+        }
+      },
+      "sample_records": [
+        {
+          "text": "These results are in contrast with the findings of Santos et al.(16), who reported a significant association between low sedentary time and healthy CVF among Portuguese",
+          "label": "result"
+        },
+        {
+          "text": "…nest burrows in close proximity of one another appears to be well founded as previously shown by several studies that measured distances between kin vs. non-kin nest burrows, including in long-term data sets (King 1989b; Viblanc et al. 2010; Arnaud, Dobson & Murie 2012; Dobson et al. 2012).",
+          "label": "background"
+        }
+      ]
+    },
+    "test": {
+      "num_examples": 1859,
+      "class_distribution": {
+        "method": {
+          "count": 604,
+          "percentage": 32.49
+        },
+        "background": {
+          "count": 996,
+          "percentage": 53.58
+        },
+        "result": {
+          "count": 259,
+          "percentage": 13.93
+        }
+      },
+      "sample_records": [
+        {
+          "text": "Chapel, as well as X10 [2], UPC [3] , CoArray Fortran [6], and Titanium [5], rely on the Partitioned Global Address Space (PGAS) memory model, which enables\nThe work has been performed under the HPC-EUROPA2 project (project number: 228398) with the support of the European Commission - Capacities Area - Research Infrastructures.",
+          "label": "background"
+        },
+        {
+          "text": "In addition, the result of the present study supports previous studies, which did not find increased rates of first-born children among individual with OCD (20,31,34).",
+          "label": "result"
+        }
+      ]
+    }
+  },
+  "dataset": "allenai/scicite",
+  "tokenizer": "allenai/scibert_scivocab_uncased",
+  "max_sequence_length": 128,
+  "seed": 42
+}

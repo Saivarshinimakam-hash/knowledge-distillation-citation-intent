@@ -1,0 +1,62 @@
+{
+  "data_config_path": "configs/data_config.json",
+  "dataset_dir_override": null,
+  "model_repository": "allenai/scibert_scivocab_uncased",
+  "model_revision": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+  "classes": [
+    {
+      "id": 0,
+      "dataset_label": "method",
+      "display_name": "Method"
+    },
+    {
+      "id": 1,
+      "dataset_label": "background",
+      "display_name": "Background"
+    },
+    {
+      "id": 2,
+      "dataset_label": "result",
+      "display_name": "Result comparison"
+    }
+  ],
+  "expected_split_sizes": {
+    "train": 8194,
+    "validation": 916,
+    "test": 1859
+  },
+  "seed": 42,
+  "training": {
+    "epochs": 3,
+    "train_batch_size": 8,
+    "gradient_accumulation_steps": 2,
+    "evaluation_batch_size": 16,
+    "learning_rate": 0.00002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_gradient_norm": 1.0,
+    "loss": "cross_entropy",
+    "class_weighting": false,
+    "oversampling": false,
+    "early_stopping": false,
+    "mixed_precision": "fp16",
+    "num_workers": 0,
+    "minimum_free_gpu_memory_gb": 6.0,
+    "require_cuda": true
+  },
+  "outputs": {
+    "artifact_dir": "artifacts/teacher",
+    "training_history_file": "outputs/teacher_training_history.json",
+    "metrics_file": "outputs/teacher_metrics.json"
+  },
+  "source_data_limitations": [
+    "The original SciCite train and validation splits contain two normalized sentence overlaps. The official split memberships are preserved; the overlaps are not moved or removed."
+  ],
+  "colab_runtime_reference": {
+    "python": "3.13.16",
+    "pytorch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "datasets": "4.8.5",
+    "gpu": "Tesla T4"
+  }
+}

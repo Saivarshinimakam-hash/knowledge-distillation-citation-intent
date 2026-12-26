@@ -1,0 +1,33 @@
+{
+  "dataset": {
+    "repository": "allenai/scicite",
+    "configuration": "default",
+    "revision": "4c40e64d8eebd9c0a8f27bb630cfbaeffc01c941",
+    "trust_remote_code": true,
+    "expected_splits": [
+      "train",
+      "validation",
+      "test"
+    ]
+  },
+  "text_column": "string",
+  "label_column": "label",
+  "expected_label_names": [
+    "method",
+    "background",
+    "result"
+  ],
+  "project_label_names": {
+    "method": "method",
+    "background": "background",
+    "result": "result_comparison"
+  },
+  "tokenizer": {
+    "repository": "allenai/scibert_scivocab_uncased",
+    "revision": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1"
+  },
+  "max_sequence_length": 128,
+  "seed": 42,
+  "processed_dataset_dir": "data/processed/scicite_tokenized",
+  "statistics_file": "outputs/dataset_statistics.json"
+}

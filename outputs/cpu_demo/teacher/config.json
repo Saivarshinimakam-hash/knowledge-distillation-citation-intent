@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "mode": "cpu_demo",
+  "role": "teacher",
+  "feature_count": 16384,
+  "embedding_dim": 64,
+  "use_bigrams": true,
+  "class_names": [
+    "Method",
+    "Background",
+    "Result comparison"
+  ],
+  "seed": 42,
+  "device": "cpu",
+  "best_epoch": 2,
+  "training_seconds": 2.162391599966213,
+  "parameter_count": 1048835
+}

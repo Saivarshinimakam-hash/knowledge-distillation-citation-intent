@@ -1,0 +1,66 @@
+# Python environments, bytecode, test caches, and temporary files.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local credentials and safety copies.
+.env
+.env.*
+.streamlit/secrets.toml
+*.bak
+*_backup_*.py
+
+# Dataset downloads, processed splits, and the approximately 9.7 GB
+# train-only teacher hidden-state cache are reproducible local artifacts.
+data/
+
+# Module 1 teacher logits and local cache metadata.
+/cache/
+
+# Never track model weights, training caches, or checkpoints.
+*.safetensors
+*.pt
+*.pth
+*.bin
+teacher_outputs/
+
+# Keep only the small predictor metadata; obtain its model weights separately.
+models/*
+!models/s6-feature-kd/
+models/s6-feature-kd/*
+!models/s6-feature-kd/config.json
+!models/s6-feature-kd/tokenizer.json
+!models/s6-feature-kd/tokenizer_config.json
+
+# Exclude raw per-run result JSONs and checkpoints, which contain local paths.
+outputs/*
+!outputs/dataset_statistics.json
+!outputs/teacher_training_history.json
+!outputs/cpu_demo/
+!outputs/final_research_results/
+
+# Retain small CPU-demo summaries/configuration only; ignore .pt files above.
+outputs/cpu_demo/*
+!outputs/cpu_demo/*.json
+!outputs/cpu_demo/*.csv
+!outputs/cpu_demo/student/
+!outputs/cpu_demo/teacher/
+outputs/cpu_demo/student/*
+!outputs/cpu_demo/student/*.json
+outputs/cpu_demo/teacher/*
+!outputs/cpu_demo/teacher/*.json
